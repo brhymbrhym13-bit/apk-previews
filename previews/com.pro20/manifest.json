@@ -1,0 +1,22 @@
+{
+  "name": "تطبيق أذكار Pro",
+  "short_name": "تطبيق أذكار Pro",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#D32F2F",
+  "description": "تحليل عيوب ومراجعات التطبيق المنافس (تطبيق أذكار المسلم) وبناء تطبيق عربي بديل ومتفوق يعالج كل نقاط ضعفه وشكاوى مستخدميه.",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
