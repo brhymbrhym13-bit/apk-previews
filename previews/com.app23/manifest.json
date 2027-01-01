@@ -5,7 +5,7 @@
   "display": "standalone",
   "background_color": "#121212",
   "theme_color": "#D32F2F",
-  "description": "اصنع لعبة سباق سيارات سريعة وممتعة باللغة العربية (واجهة RTL) تعمل أوفلاين بالكامل باستخدام Flutter النقي (CustomPainter + AnimationController / Ticker) بدون أي صور أو ملفات صوتية خارجية وبدون حزم إضافية غير shared_preferences، لضمان أداء سلس وسرعة استجابة عالية.\n\nالمواصفات المطل",
+  "description": "شاشة السباق الحالية معطوبة وتظهر شاشة سوداء فيها كلمة Score فقط بدون أي رسم أو تحكم!\nأعد كتابة شاشة السباق (RaceScreen) بالكامل بحيث:\n1. تستخدم LayoutBuilder مع CustomPaint(size: Size(constraints.maxWidth, constraints.maxHeight), painter: RacePainter(...)) لتغطية كامل الشاشة فعلي",
   "orientation": "portrait-primary",
   "icons": [
     {
