@@ -1,0 +1,22 @@
+{
+  "name": "سباق الأسفلت",
+  "short_name": "سباق الأسفلت",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#D32F2F",
+  "description": "لعبة سباق سيارات سريعة باللغة العربية (واجهة RTL) تعمل أوفلاين بالكامل باستخدام Flutter CustomPainter و Ticker بمعدل 60 إطار/ثانية بدون أي صور أو ملفات صوتية خارجية، وبحزمة shared_preferences فقط لحفظ النقاط والعملات والسيارات.\n\nالمتطلبات البصرية (إلزامية بالكامل):\n- ممنوع نهائيا",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/Icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/Icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
